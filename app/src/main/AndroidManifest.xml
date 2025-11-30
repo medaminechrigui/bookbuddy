@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.bookbuddy">
+    <!-- Permissions Internet pour API et Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BookBuddy"
+        android:usesCleartextTraffic="true">
+        <activity
+            android:name=".ProfileActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity" />
+        <activity
+            android:name=".RecommendationsActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity" /> <!-- Activity de connexion (activité principale au démarrage) -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Dashboard -->
+        <activity
+            android:name=".DashboardActivity"
+            android:exported="false" /> <!-- Ajouter un livre -->
+        <activity
+            android:name=".AddBookActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity" /> <!-- Ma bibliothèque -->
+        <activity
+            android:name=".LibraryActivity"
+            android:exported="false"
+            android:parentActivityName=".DashboardActivity" /> <!-- Détails du livre -->
+        <activity
+            android:name=".BookDetailsActivity"
+            android:exported="false"
+            android:parentActivityName=".LibraryActivity" />
+    </application>
+
+</manifest>

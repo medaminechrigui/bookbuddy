@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "207507212376",
+    "project_id": "bookbuddy-435fc",
+    "storage_bucket": "bookbuddy-435fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207507212376:android:796ba03a3752a01d95e22d",
+        "android_client_info": {
+          "package_name": "com.example.bookbuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1IJhf461tUBU1KSt5Z0mbYfRA5lfbsA8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

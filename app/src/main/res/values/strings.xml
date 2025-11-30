@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BookBuddy</string>
+    <string name="app_logo">Logo de l\'application</string>
+
+    <!-- Login -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="register_button">S\'inscrire</string>
+    <string name="switch_to_register">Pas de compte? Inscrivez-vous</string>
+    <string name="switch_to_login">Déjà un compte? Connectez-vous</string>
+
+    <!-- Dashboard -->
+    <string name="welcome">Bienvenue</string>
+    <string name="statistics">Statistiques</string>
+    <string name="quick_actions">Actions rapides</string>
+    <string name="add_book">Ajouter un livre</string>
+    <string name="my_library">Ma bibliothèque</string>
+    <string name="recommendations">Recommandations</string>
+    <string name="my_profile">Mon profil</string>
+
+    <!-- Add Book -->
+    <string name="book_title">Titre du livre</string>
+    <string name="book_author">Auteur</string>
+    <string name="reading_status">Statut de lecture</string>
+    <string name="rating">Note</string>
+    <string name="comment">Commentaire</string>
+    <string name="save">Enregistrer</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Library -->
+    <string name="my_library_title">Ma Bibliothèque</string>
+    <string name="empty_library">Aucun livre dans votre bibliothèque</string>
+
+    <!-- Book Details -->
+    <string name="delete_book">Supprimer ce livre</string>
+    <string name="back">Retour</string>
+    <string name="delete_confirmation">Êtes-vous sûr de vouloir supprimer ce livre?</string>
+
+    <!-- Profile -->
+    <string name="profile">Profil</string>
+    <string name="logout">Se déconnecter</string>
+    <string name="delete_account">Supprimer mon compte</string>
+    <string name="member_since">Membre depuis:</string>
+
+    <!-- Messages -->
+    <string name="loading">Chargement…</string>
+    <string name="error">Erreur</string>
+    <string name="success">Succès</string>
+</resources>
